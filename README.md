@@ -12,6 +12,19 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>⚙️ <a href="https://github.com/prayush-sinha/rfq-costing">RFQ Costing &amp; CPQ</a></h3>
+      <p>An enterprise B2B RFQ-to-Quote &amp; CPQ platform with deterministic <code>decimal.js</code> costing, PostgreSQL immutability triggers, Claude AI extraction, and <code>/diagnostics</code> observability.</p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Next.js_16-000?style=flat&logo=nextdotjs&logoColor=white"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat&logo=drizzle&logoColor=black"/>
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white"/>
+      </p>
+      <sub>Deterministic Margin Engine · PG Audit Triggers · &gt;₹25L Approval Gate · 179 Tests</sub>
+    </td>
+    <td width="50%" valign="top">
       <h3>🎯 <a href="https://github.com/prayush-sinha/scoutcard">ScoutCard</a></h3>
       <p>A full-stack recruitment platform for competitive Valorant Premier teams — verified stats, real-time Kanban pipelines, and smart schedule-overlap matching.</p>
       <p>
@@ -22,8 +35,10 @@
         <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white"/>
         <img src="https://img.shields.io/badge/Socket.io-010101?style=flat&logo=socketdotio&logoColor=white"/>
       </p>
-      <sub>Discord OAuth · Tracker.gg Verification · Drag-and-Drop Kanban · 50+ Tests</sub>
+      <sub>Discord OAuth · Tracker.gg Verification · Drag-and-Drop Kanban · 40+ Security &amp; Unit Tests</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🧠 <a href="https://github.com/prayush-sinha/pokemon-showdown-bot">Pokémon Showdown Bot</a></h3>
       <p>An autonomous game-theoretic AI that plays competitive Pokémon using Expectiminimax search, a Set-Transformer neural policy net, and inverse damage inference.</p>
@@ -34,9 +49,7 @@
       </p>
       <sub>Nash Equilibrium Solver · Bayesian Metagame Priors · Self-Attention Policy Pruning</sub>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3>🌐 <a href="https://github.com/smart-route-ai-team/noc-smart-routing-system">NOC Smart Routing System</a></h3>
       <p>A dataset-driven Network-on-Chip routing simulator with multi-level intelligence — from Dijkstra/A*/K-Shortest Paths through congestion-aware adaptive routing to autonomous Q-Learning, plus a protocol selection engine for UART/I2C/SPI and ARQ packet-drop simulation. Built with a team of 5.</p>
       <p>
@@ -86,6 +99,7 @@
 **Tools**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000?style=for-the-badge&logo=vercel&logoColor=white)
 ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
