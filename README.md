@@ -38,7 +38,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📊 ProcessPulse — Process-Mining &amp; AI Analyzer</h3>
+      <h3>📊 <a href="https://github.com/prayush-sinha/processpulse">ProcessPulse — Process-Mining &amp; AI Analyzer</a></h3>
       <p>End-to-end Order-to-Cash process-mining workbench with dual PostgreSQL 16 / DuckDB parity, SQL window-function DFG discovery, Scikit-learn SLA risk prediction, and a SQL-grounded AI Copilot.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
